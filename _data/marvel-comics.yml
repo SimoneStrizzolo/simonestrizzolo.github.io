@@ -287,6 +287,22 @@
     - src: /assets/img/marvel-comics/spiderman-blu.png
   collegate: []
 
+- id: house-of-m
+  titolo: "House of M"
+  personaggi: [Avengers, X-men, Scarlett Witch]
+  anno: 2005
+  edizione: Marvel Pocket
+  fumetti: "House of M (2005) #1/8"
+  autori: [Brian Michael Bendis, Olivier Coipel]
+  link: "https://www.panini.it/shp_ita_it/house-of-m-mapok018isbn-it08.html"
+  trama: >
+    Wanda impazzisce e crea un mondo utopico dove i mutanti regnano (sotto la bandiera di M). Wolverine, Emma Frost e altri Avenger intervengono.
+    Alla fine, Wanda ristabilisce il mondo com'era ma toglie i poteri a quasi tutti i mutanti, compreso Magneto.
+  immagini:
+    - src: /assets/img/marvel-comics/house-of-m.png
+      alt: "House of M"
+  collegate: [avengers-divisi, civil-war]
+
 - id: avengers-divisi
   titolo: "Avengers Divisi"
   personaggi: [Avengers, Scarlett Witch]
@@ -303,7 +319,7 @@
   immagini:
     - src: /assets/img/marvel-comics/avengers-divisi.png
       alt: "Avengers Divisi"
-  collegate: []
+  collegate: [house-of-m, civil-war]
 
 - id: civil-war
   titolo: "Civil War"
@@ -327,7 +343,7 @@
     di un'Iniziativa dei Cinquanta Stati.
   immagini:
     - src: /assets/img/marvel-comics/civil-war.jpg
-  collegate: []
+  collegate: [house-of-m, avengers-divisi]
 
 - id: annihilation
   titolo: "Annihilation"
