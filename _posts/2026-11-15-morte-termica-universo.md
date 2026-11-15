@@ -277,6 +277,7 @@ Qui si entra nella speculazione.
 
 - **Ricorrenze di Poincaré**: un sistema chiuso, prima o poi, torna arbitrariamente vicino alla sua configurazione iniziale. L'idea è semplice: in un sistema chiuso il numero di posizioni che le particelle possono assumere è limitato, non infinito. Con un tempo infinito a disposizione, prima o poi le particelle tornano al loro posto. L'universo, in tempi senza senso (10<sup>10<sup>10<sup>76</sup></sup></sup> anni), potrebbe "resettarsi".
 - **Fluttuazioni**: con lo stesso ragionamento, c'è una probabilità quasi zero, ma non proprio zero, che da un momento all'altro in un punto si concentri una densità di energia così elevata da generare un nuovo Big Bang "figlio".
+- **Rapporto tra tempo ed entropia:** qui si entra molto in profondità. Cerco di semplificare al massimo concetti molto avanzati di teoria della fisica (che, però, non conosco appieno). Il tempo e l'entropia vanno a "braccetto": il primo misura l'aumento del secondo. Ciò implica che, affinché il tempo esista, qualcosa deve accadere: se non accade più nulla, come si può misurare il tempo? La morte termica dell'universo, quindi, coinciderà con la cessazione del tempo. Ma cos'è un universo senza tempo?
 - **Filosofia**: cosa significa "fine" in un universo senza fine?
 
 <details class="hd-sources">
@@ -284,6 +285,7 @@ Qui si entra nella speculazione.
   <ol>
     <li>Kurzgesagt: <a href="https://youtu.be/FgnjdW-x7mQ">video</a>.</li>
     <li>Scintropy: <a href="https://youtu.be/XU1ebQOSVHA">video</a>.</li>
+    <li>Amedeo Balbi: <a href="https://youtu.be/8piALhTV6vw">video</a>.</li>
     <li>Claude: articolo preparato da me, infografica fatta da Claude.</li>
   </ol>
 </details>
