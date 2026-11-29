@@ -267,7 +267,42 @@
     di convincere Magneto a cambiare la linea temporale.
   immagini:
     - src: /assets/img/marvel-comics/xmen-era-apocalisse1.png
-  collegate: []
+  collegate: [xmen-era-apocalisse-2]
+
+- id: xmen-era-apocalisse-2
+  titolo: "X-men L'era di Apocalisse 2: Fuoco nel cielo"
+  personaggi: [X-men, Apocalisse, Magneto, Rogue, Sabretooth, Blink, Weapon X, Jean Grey, Ciclope, Nightcrawler, Gambit]
+  anno: 1995
+  edizione: Marvel Masterseries
+  fumetti: >
+    Astonishing X-Men (1995) #2/3, Amazing X-Men (1995) #2/3, Gambit and
+    the X-Ternals (1995) #2, Generation Next (1995) #2, Weapon X (1995) #2,
+    X-Calibre (1995) #2/3, Factor X (1995) #2/3, X-Man (1995) #2/3,
+    X-Universe (1995) #1
+  autori: [Scott Lobdell, Fabian Nicieza, Larry Hama, Warren Ellis, Joe Madureira, Adam Kubert]
+  link: "https://www.panini.it/shp_ita_it/marvel-masterseries-x-men-l-era-di-apocalisse-2-mmser015isbn-it08.html"
+  trama: >
+    Parte 2: le squadre di Magneto partono tutte in missione per preparare il
+    ritorno alla realtà originale. Il gruppo di Rogue (con Blink, Morph,
+    Sunfire e Sabretooth) scende in campo contro Holocaust, il sadico figlio
+    di Apocalisse: Sabretooth, ormai fedele agli X-men e protettore di Blink,
+    finisce catturato e incatenato, e lo stesso Magneto, affrontando
+    Apocalisse di persona, viene sconfitto e fatto prigioniero. In Europa
+    Weapon X (Logan, con una mano sola) e Jean lavorano per l'Alto Consiglio
+    umano, che prepara un bombardamento nucleare per radere al suolo
+    l'America e con essa Apocalisse: Jean, inorridita, lascia Logan e torna
+    dagli X-men. Nella fortezza di Sinistro Ciclope comincia a tradire i suoi
+    padroni per Jean e si scontra col fratello Havok, mentre Bestia Nera
+    continua i suoi esperimenti. Nightcrawler trova Avalon, il rifugio
+    segreto dei mutanti, e scopre che Mystica è sua madre; Gambit e gli
+    X-Ternals volano nello spazio a cercare il frammento del Cristallo
+    M'Kraan necessario a Alfiere per riscrivere la storia. Il volume si
+    chiude con Magneto in catene e gli X-men decimati, a un passo dallo
+    scontro finale.
+  immagini:
+    - src: /assets/img/marvel-comics/xmen-era-apocalisse2.png
+      alt: "X-men L'era di Apocalisse 2: Fuoco nel cielo - copertina"
+  collegate: [xmen-era-apocalisse]
 
 - id: spiderman-blu
   titolo: "Spider-Man Blu"
