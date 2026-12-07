@@ -122,6 +122,34 @@
     - src: /assets/img/marvel-comics/daredevil-rinascita.jpg
   collegate: []
 
+- id: doom-vs-doctor-strange
+  titolo: "Doom vs Doctor Strange: Trionfo e Tormento"
+  personaggi: [Doctor Destino, Doctor Strange, Mefisto, Cynthia von Doom]
+  anno: 1989
+  edizione: "Doom Wars Collection"
+  fumetti: "Doctor Strange and Doctor Doom: Triumph and Torment (1989)"
+  autori: [Roger Stern, Mike Mignola, Mark Badger]
+  link: "https://www.panini.it/shp_ita_it/doom-vs-doctor-strange-madoc003isbn-it08.html"
+  trama: >
+    I Vishanti indicono un torneo tra i più potenti maghi della Terra per
+    scegliere il nuovo Stregone Supremo: vince Doctor Strange, ma Doctor
+    Destino ottiene il diritto a un favore. Destino gli chiede di aiutarlo a
+    liberare l'anima della madre Cynthia, venduta a Mefisto, che ogni anno
+    nella notte di mezza estate tenta invano di strappare al demone. Scesi
+    insieme all'Inferno, Mefisto offre a Destino l'anima della madre in
+    cambio di quella di Strange: Destino accetta e lo tradisce, ma aveva
+    nascosto su di lui un congegno per liberarsi. Cynthia, inorridita dal
+    tradimento del figlio, rifiuta la salvezza e proprio con questo gesto
+    si redime, sfuggendo per sempre a Mefisto e ascendendo. I due tornano in
+    Latveria: Strange si chiede se Destino avesse previsto tutto, mentre lui,
+    raggiunto lo scopo di una vita, si chiude nelle sue stanze. In appendice
+    c'è una storia che racconta come ogni anno Destino tenti di salvare
+    l'anima della madre.
+  immagini:
+    - src: /assets/img/marvel-comics/triumph-and-torment.png
+      alt: "Doom vs Doctor Strange: Trionfo e Tormento - copertina"
+  collegate: [doctor-strange-strange-vs-strange]
+
 - id: thanos-quest
   titolo: "Thanos Quest"
   personaggi: [Thanos, Morte, Adam Warlock]
