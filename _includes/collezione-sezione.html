@@ -32,7 +32,14 @@
     {% if storia.posseduto != nil %}
       <p>{% if storia.posseduto %}✅ Ce l'ho già{% else %}❌ Non ce l'ho ancora{% endif %}</p>
     {% endif %}
-    <p><strong>Anno:</strong> {{ storia.anno }} &middot; <strong>Edizione:</strong> {{ storia.edizione }}</p>
+    {% if storia.uscita %}
+      {% assign uscita_parti = storia.uscita | split: "-" %}
+      {% assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," %}
+      {% assign mese_idx = uscita_parti[1] | plus: 0 | minus: 1 %}
+    <p><strong>Uscita:</strong> {{ mesi[mese_idx] }} {{ uscita_parti[0] }} &middot;
+    {% else %}
+    <p><strong>Anno:</strong> {{ storia.anno }} &middot;
+    {% endif %} <strong>Edizione:</strong> {{ storia.edizione }}</p>
     {% if storia.fumetti %}<p><strong>Fumetti:</strong> {{ storia.fumetti }}</p>{% endif %}
     <p><strong>Autori:</strong> {{ storia.autori | join: ", " }}</p>
     <p><strong>Personaggi:</strong>

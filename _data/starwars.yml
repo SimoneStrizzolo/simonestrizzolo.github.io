@@ -1,7 +1,7 @@
 - id: aftermath
   titolo: "Aftermath"
   personaggi: [Norra Wexley, Wedge Antilles, Rae Sloane]
-  anno: 2015
+  uscita: "2015-09"
   edizione: Star Wars Narrativa
   autori: [Chuck Wendig]
   link: "https://starwarslibricomics.it/2015/09/10/recensione-aftermath/"
@@ -22,7 +22,7 @@
 - id: stelle-perdute
   titolo: "Stelle Perdute"
   personaggi: [Thane Kyrell, Ciena Ree]
-  anno: 2015
+  uscita: "2015-09"
   edizione: Star Wars Romanzi (Panini)
   autori: [Claudia Gray]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-stelle-perdute-mswro080isbn-it08.html"
@@ -45,7 +45,7 @@
 - id: tarkin
   titolo: "Tarkin"
   personaggi: [Wilhuff Tarkin, Darth Vader, Imperatore Palpatine]
-  anno: 2014
+  uscita: "2014-11"
   edizione: Star Wars Narrativa
   autori: [James Luceno]
   link: "https://starwarslibricomics.it/2016/08/12/recensione-tarkin/"
@@ -68,7 +68,7 @@
 - id: una-nuova-alba
   titolo: "Una Nuova Alba"
   personaggi: [Kanan Jarrus, Hera Syndulla]
-  anno: 2014
+  uscita: "2014-09"
   edizione: Star Wars Romanzi (Panini)
   autori: [John Jackson Miller]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-una-nuova-alba-mswro055isbn-it08.html"
@@ -90,7 +90,7 @@
 - id: battlefront-la-compagnia-twilight
   titolo: "Battlefront: la Compagnia Twilight"
   personaggi: [Hazram Namir, Micha "Howl" Evon, Everi Chalis]
-  anno: 2015
+  uscita: "2015-11"
   edizione: Multiplayer.it Edizioni
   autori: [Alexander Freed]
   link: "https://starwarslibricomics.it/2016/11/17/star-wars-battlefront-compagnia-twilight-multiplayer-it-edizioni/"
@@ -112,7 +112,7 @@
 - id: erede-dei-jedi
   titolo: "L'Erede dei Jedi"
   personaggi: [Luke Skywalker, Nakari Kelen]
-  anno: 2015
+  uscita: "2015-03"
   edizione: Star Wars Narrativa
   autori: [Kevin Hearne]
   link: "https://starwarslibricomics.it/2016/12/22/recensione-l-erede-dei-jedi/"
@@ -133,7 +133,7 @@
 - id: i-signori-dei-sith
   titolo: "I Signori dei Sith"
   personaggi: [Darth Vader, Imperatore Palpatine, Cham Syndulla]
-  anno: 2015
+  uscita: "2015-04"
   edizione: Star Wars Romanzi (Panini)
   autori: [Paul S. Kemp]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-i-signori-dei-sith-mswro073isbn-it08.html"
@@ -155,7 +155,7 @@
 - id: lapprendista-del-lato-oscuro
   titolo: "L'Apprendista del Lato Oscuro"
   personaggi: [Quinlan Vos, Asajj Ventress, Conte Dooku]
-  anno: 2015
+  uscita: "2015-07"
   edizione: Star Wars Romanzi (Panini)
   autori: [Christie Golden]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-l-apprendista-del-lato-oscuro-mswro063isbn-it08.html"
@@ -175,7 +175,7 @@
 - id: aftermath-debito-di-vita
   titolo: "Aftermath: Debito di Vita"
   personaggi: [Han Solo, Chewbacca, Norra Wexley, Rae Sloane]
-  anno: 2016
+  uscita: "2016-07"
   edizione: Star Wars Narrativa
   autori: [Chuck Wendig]
   link: "https://starwarslibricomics.it/2017/03/01/recensione-aftermath-debito-di-vita/"
@@ -196,7 +196,7 @@
 - id: aftermath-la-fine-dellimpero
   titolo: "Aftermath: la Fine dell'Impero"
   personaggi: [Norra Wexley, Rae Sloane, Gallius Rax, Leia Organa]
-  anno: 2017
+  uscita: "2017-02"
   edizione: Star Wars Narrativa
   autori: [Chuck Wendig]
   link: "https://starwarslibricomics.it/2017/03/21/recensione-aftermath-la-fine-dell-impero/"
@@ -217,7 +217,7 @@
 - id: catalizzatore-un-romanzo-di-rogue-one
   titolo: "Catalizzatore: un romanzo di Rogue One"
   personaggi: [Galen Erso, Lyra Erso, Orson Krennic]
-  anno: 2016
+  uscita: "2016-11"
   edizione: Star Wars Romanzi (Panini)
   autori: [James Luceno]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-catalizzatore-un-romanzo-di-rogue-one-mswro052isbn-it08.html"
@@ -239,7 +239,7 @@
 - id: leia-principessa-di-alderaan
   titolo: "Leia, Principessa di Alderaan"
   personaggi: [Leia Organa, Bail Organa, Breha Organa]
-  anno: 2017
+  uscita: "2017-09"
   edizione: Star Wars Narrativa
   autori: [Claudia Gray]
   link: "https://starwarslibricomics.it/2018/07/09/recensione-leia-principessa-di-alderaan/"
@@ -260,7 +260,7 @@
 - id: legami-di-sangue
   titolo: "Legami di Sangue"
   personaggi: [Leia Organa, Han Solo, Ammiraglio Ackbar]
-  anno: 2016
+  uscita: "2016-05"
   edizione: Star Wars Romanzi (Panini)
   autori: [Claudia Gray]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-legami-di-sangue-mswro056isbn-it08.html"
@@ -282,7 +282,7 @@
 - id: star-wars-ahsoka
   titolo: "Ahsoka"
   personaggi: [Ahsoka Tano, Bail Organa]
-  anno: 2016
+  uscita: "2016-10"
   edizione: Star Wars Romanzi (Panini)
   autori: [E.K. Johnston]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-ahsoka-mswro043isbn-it08.html"
@@ -304,7 +304,7 @@
 - id: thrawn
   titolo: "Thrawn"
   personaggi: [Thrawn, Eli Vanto, Arihnda Pryce]
-  anno: 2017
+  uscita: "2017-04"
   edizione: Star Wars Romanzi (Panini)
   autori: [Timothy Zahn]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-thrawn-1-mswro017isbn-it08.html"
@@ -326,7 +326,7 @@
 - id: phasma
   titolo: "Phasma"
   personaggi: [Phasma, Cardinal, Vi Moradi]
-  anno: 2017
+  uscita: "2017-09"
   edizione: Star Wars Narrativa
   autori: [Delilah S. Dawson]
   link: "https://starwarslibricomics.it/2019/06/18/recensione-phasma/"
@@ -349,7 +349,7 @@
 - id: le-leggende-di-luke-skywalker
   titolo: "Le Leggende di Luke Skywalker"
   personaggi: [Luke Skywalker]
-  anno: 2017
+  uscita: "2017-10"
   edizione: Star Wars Narrativa
   autori: [Ken Liu]
   link: "https://starwarslibricomics.it/2019/08/18/recensione-le-leggende-di-luke-skywalker/"
@@ -371,7 +371,7 @@
 - id: star-wars-last-shot
   titolo: "Last Shot"
   personaggi: [Han Solo, Lando Calrissian, Leia Organa, Chewbacca]
-  anno: 2018
+  uscita: "2018-04"
   edizione: Star Wars Narrativa
   autori: [Daniel José Older]
   link: "https://starwarslibricomics.it/2019/08/31/star-wars-last-shot-del-rey/"
@@ -394,7 +394,7 @@
 - id: thrawn-alleanze
   titolo: "Thrawn: Alleanze"
   personaggi: [Thrawn, Darth Vader, Anakin Skywalker, Padmé Amidala]
-  anno: 2018
+  uscita: "2018-07"
   edizione: Star Wars Romanzi (Panini)
   autori: [Timothy Zahn]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-thrawn-alleanze-mswro020isbn-it08.html"
@@ -416,7 +416,7 @@
 - id: thrawn-tradimento
   titolo: "Thrawn: Tradimento"
   personaggi: [Thrawn, Eli Vanto, Orson Krennic, Wilhuff Tarkin]
-  anno: 2019
+  uscita: "2019-07"
   edizione: Star Wars Romanzi (Panini)
   autori: [Timothy Zahn]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-thrawn-tradimento-mswro003isbn-it08.html"
@@ -438,7 +438,7 @@
 - id: thrawn-ascendenza-insorge-il-caos
   titolo: "Thrawn: l'Ascendenza 1 - Insorge il Caos"
   personaggi: [Thrawn, Ammiraglio Ar'alani, Generale Yiv il Benevolo]
-  anno: 2020
+  uscita: "2020-09"
   edizione: Star Wars Romanzi (Panini)
   autori: [Timothy Zahn]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-thrawn-l-ascendenza-1-mswro006isbn-it08.html"
@@ -460,7 +460,7 @@
 - id: thrawn-ascendenza-il-bene-superiore
   titolo: "Thrawn: l'Ascendenza 2 - Il Bene Superiore"
   personaggi: [Thrawn, Syndic Thurfian, Syndic Zistalmu]
-  anno: 2021
+  uscita: "2021-04"
   edizione: Star Wars Romanzi (Panini)
   autori: [Timothy Zahn]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-thrawn-l-ascendenza-2-mswro014isbn-it08.html"
@@ -483,7 +483,7 @@
 - id: thrawn-ascendenza-3-guerra-minore
   titolo: "Thrawn: l'Ascendenza 3 - Guerra Minore"
   personaggi: [Thrawn, Thrass, Ammiraglio Ar'alani]
-  anno: 2021
+  uscita: "2021-11"
   edizione: Star Wars Romanzi (Panini)
   autori: [Timothy Zahn]
   link: "https://www.panini.it/shp_ita_it/star-wars-romanzi-thrawn-l-ascendenza-3-mswro024isbn-it08.html"
@@ -504,7 +504,7 @@
 - id: la-luce-dei-jedi
   titolo: "La Luce dei Jedi"
   personaggi: [Avar Kriss, Loden Greatstorm, Marchion Ro, Elzar Mann, Bell Zettifar]
-  anno: 2021
+  uscita: "2021-01"
   edizione: "Star Wars: L'Alta Repubblica (Panini Comics, ed. italiana)"
   autori: [Charles Soule]
   link: ""
@@ -537,7 +537,7 @@
 - id: una-prova-di-coraggio
   titolo: "Una Prova di Coraggio"
   personaggi: [Vernestra Rwoh, Avon Starros, Imri Cantaros, Honesty Weft, J-6, Klinith Da, Gwishi]
-  anno: 2021
+  uscita: "2021-01"
   edizione: "Star Wars: L'Alta Repubblica (romanzo junior, Panini Comics / Disney-Lucasfilm Press)"
   autori: [Justina Ireland]
   link: ""
@@ -570,7 +570,7 @@
 - id: star-wars-alta-repubblica-nelloscurita
   titolo: "Nell'Oscurità"
   personaggi: [Reath Silas, Orla Jareni, Cohmac Vitas, Dez Rydan, Affie Hollow, Leox Gyasi, Nan, Marchion Ro]
-  anno: 2021
+  uscita: "2021-02"
   edizione: "Star Wars: L'Alta Repubblica (High Republic)"
   autori: [Claudia Gray]
   link: ""
@@ -599,7 +599,7 @@
 - id: rising-storm-cavan-scott
   titolo: "Si Alza la Tempesta"
   personaggi: [Elzar Mann, Stellan Gios, Bell Zettifar, Loden Greatstorm, Ty Yorrick, Marchion Ro, Lourna Dee, Lina Soh, Rhil Dairo]
-  anno: 2021
+  uscita: "2021-06"
   edizione: "Star Wars: L'Alta Repubblica (High Republic) - Fase I"
   autori: [Cavan Scott]
   link: ""
@@ -631,7 +631,7 @@
 - id: fuori-dalle-ombre
   titolo: "Fuori dalle Ombre"
   personaggi: [Sylvestri Yarrow, Vernestra Rwoh, Imri Cantaros, Cohmac Vitus, Reath Silas]
-  anno: 2021
+  uscita: "2021-07"
   edizione: "Star Wars: L'Alta Repubblica (High Republic) — romanzo Young Adult"
   autori: [Justina Ireland]
   link: ""
@@ -663,7 +663,7 @@
 - id: la-stella-caduta
   titolo: "La Stella Caduta"
   personaggi: [Marchion Ro, Avar Kriss, Elzar Mann, Stellan Gios, Bell Zettifar, Sskeer, Lourna Dee]
-  anno: 2022
+  uscita: "2022-01"
   edizione: "Star Wars Romanzi Vol. 16 (Panini Comics, collana Star Wars: L'Alta Repubblica)"
   autori: [Claudia Gray]
   link: ""
@@ -692,7 +692,7 @@
 - id: orizzonte-di-mezzanotte
   titolo: "Orizzonte di Mezzanotte"
   personaggi: [Reath Silas, Ram Jomaram, Cohmac Vitus, Kantam Sy, Zeen Mrala, Lula Talisola, "Alys \"Crash\" Ongwa", Krix Kamerat, Nomar Tralmat, Yoda]
-  anno: 2022
+  uscita: "2022-02"
   edizione: "Star Wars: L'Alta Repubblica (High Republic) - Fase I, romanzo YA"
   autori: [Daniel José Older]
   link: ""
@@ -727,7 +727,7 @@
 - id: star-wars-alta-repubblica-il-sentiero-dellinganno
   titolo: "Il Sentiero dell'Inganno"
   personaggi: [Marda Ro, Kevmo Zink, Zallah Macri, Yana Ro, "Elecia (\"la Madre\")", Kor]
-  anno: 2022
+  uscita: "2022-10"
   edizione: "Star Wars Romanzi (Panini Comics), vol. 26 - L'Alta Repubblica: Fase II"
   autori: [Tessa Gratton, Justina Ireland]
   link: ""
@@ -759,7 +759,7 @@
 - id: convergenza-zoraida-cordova
   titolo: "Convergenza"
   personaggi: [Gella Nattai, Axel Greylark, Xiri A'lbaran, Phan-Tu Zenn, Chancellor Kyong]
-  anno: 2022
+  uscita: "2022-11"
   edizione: "Star Wars: L'Alta Repubblica (High Republic) - Era del Prequel"
   autori: [Zoraida Córdova]
   link: ""
@@ -792,7 +792,7 @@
 - id: la-battaglia-di-jedha
   titolo: "La Battaglia di Jedha"
   personaggi: [Maestro Creighton Sun, Cavaliere Jedi Aida Forte, "Ambasciatore Tintak (E'ronoh)", La Madre, Tilson]
-  anno: 2023
+  uscita: "2023-01"
   edizione: "Star Wars: L'Alta Repubblica (High Republic)"
   autori: [George Mann]
   link: ""
@@ -827,7 +827,7 @@
 - id: cataclisma-lydia-kang
   titolo: "Cataclisma"
   personaggi: [Yaddle, Gella Nattai, Axel Greylark, Xiri A'lbaran, Phan-tu Zenn, "La Madre (Path of the Open Hand)"]
-  anno: 2023
+  uscita: "2023-04"
   edizione: "Star Wars: L'Alta Repubblica (High Republic) - Fase II"
   autori: [Lydia Kang]
   link: ""
@@ -856,7 +856,7 @@
 - id: il-sentiero-della-vendetta
   titolo: "Il Sentiero della Vendetta"
   personaggi: [Marda Ro, Yana Ro, "Elecia Zeveron (la Madre)", Oliviah Zeveron]
-  anno: 2023
+  uscita: "2023-05"
   edizione: "Star Wars: L'Alta Repubblica (High Republic) - Fase II"
   autori: [Cavan Scott]
   link: ""
@@ -885,7 +885,7 @@
 - id: occhio-delloscurita-mann
   titolo: "L'Occhio dell'Oscurità"
   personaggi: [Avar Kriss, Elzar Mann, Bell Zettifar, Marchion Ro, Lina Soh, Ghirra Starros, Pra-Tre Veter]
-  anno: 2023
+  uscita: "2023-11"
   edizione: "Star Wars: L'Alta Repubblica (High Republic) - Fase III"
   autori: [George Mann]
   link: ""
@@ -916,7 +916,7 @@
 - id: sfidare-la-tempesta
   titolo: "Sfidare la Tempesta"
   personaggi: [Vernestra Rwoh, Avon Starros, Imri Cantaros, Jordanna Sparkburn, Xylan Graf, Sylvestri Yarrow]
-  anno: 2024
+  uscita: "2024-03"
   edizione: "Star Wars Romanzi: L'Alta Repubblica (Panini Comics)"
   autori: [Tessa Gratton, Justina Ireland]
   link: ""

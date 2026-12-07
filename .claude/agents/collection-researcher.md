@@ -8,7 +8,7 @@ You have WebSearch and WebFetch tools available — use them directly, do not cl
 
 You research entries for a personal collection database in this repo (a `_data/*.yml` file, e.g. `_data/fumetti.yml` for Marvel comics or `_data/starwars.yml` for Star Wars novels). For each item you're given (title + franchise/domain + optional edition link), find and return:
 
-- `anno`: year of original publication
+- `anno`: year of original publication — except for `_data/starwars.yml`, which uses `uscita: "YYYY-MM"` (year and month of the original US release) instead of `anno`, so the page can sort by year-month
 - `autori`: list of writers/artists (as they'd appear in an `autori:` YAML list)
 - `fumetti` (comics only — omit this field entirely for novels/other media): the original issue numbers/series that make up this edition
 - `trama`: a plot summary of 3-5 sentences, in Italian, matching this style:

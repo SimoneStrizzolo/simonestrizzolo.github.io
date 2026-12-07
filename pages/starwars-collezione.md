@@ -14,8 +14,8 @@ permalink: /starwars/collezione
 .fumetti-close { display: inline-block; margin-bottom: 1rem; }
 </style>
 
-{% assign romanzi = site.data.starwars | where_exp: "s", "s.saga != 'alta-repubblica'" | sort: "anno" %}
-{% assign alta_repubblica = site.data.starwars | where_exp: "s", "s.saga == 'alta-repubblica'" | sort: "anno" %}
+{% assign romanzi = site.data.starwars | where_exp: "s", "s.saga != 'alta-repubblica'" | sort: "uscita" %}
+{% assign alta_repubblica = site.data.starwars | where_exp: "s", "s.saga == 'alta-repubblica'" | sort: "uscita" %}
 
 {% include collezioni-nav.html %}
 
