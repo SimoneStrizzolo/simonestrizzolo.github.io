@@ -148,7 +148,7 @@
   immagini:
     - src: /assets/img/marvel-comics/triumph-and-torment.png
       alt: "Doom vs Doctor Strange: Trionfo e Tormento - copertina"
-  collegate: [doctor-strange-strange-vs-strange]
+  collegate: [doctor-strange-strange-vs-strange, un-mondo-sotto-destino]
 
 - id: thanos-quest
   titolo: "Thanos Quest"
@@ -869,4 +869,36 @@
     nuovo Stregone Supremo, dando inizio all'era "One World Under Doom".
   immagini:
     - src: /assets/img/marvel-comics/blood-hunt.jpg
-  collegate: []
+  collegate: [un-mondo-sotto-destino]
+
+- id: un-mondo-sotto-destino
+  titolo: "Un mondo sotto Destino"
+  personaggi: [Doctor Destino, Fantastici 4, Valeria Richards, Avengers, X-Men, Scarlet Witch, Dormammu]
+  anno: 2025
+  edizione: Marvel Collection
+  fumetti: "One World Under Doom (2025) 1-9"
+  autori: [Ryan North, R.B. Silva]
+  link: "https://www.panini.it/shp_ita_it/un-mondo-sotto-destino-mfrst230isbn-it08.html"
+  trama: >
+    Divenuto Stregone Supremo dopo Blood Hunt, Destino si proclama Imperatore
+    e unifica il mondo sotto la bandiera della Latveria, conquistando popoli
+    e governi con un'apparente utopia di benessere, la Pax Victoris: elimina
+    Zemo sostituendolo con un Doombot e restituisce a Ben Grimm la forma
+    umana. Avengers, X-Men, Fantastici Quattro e persino i Signori del Male
+    tentano di rovesciarlo, ma l'irruzione di Dormammu costringe gli eroi ad
+    allearsi con Destino, che lo ricaccia nella Dimensione Oscura.
+    Infiltratesi sotto la cupola della Latveria, Donna Invisibile, Vedova Nera
+    e Scarlet Witch scoprono che la città è un'illusione e che il potere di
+    Destino si alimenta con l'energia vitale di un milione di sudditi; Reed,
+    divenuto Scienziato Supremo, prova a smascherarlo ma viene sconfitto.
+    Nello scontro finale Destino annienta gli eroi facendo esplodere la
+    propria armatura, ma uccide involontariamente la figlioccia Valeria
+    Richards. Respinto dai Vishanti, ottiene dal Tribunale Vivente la
+    resurrezione di Valeria in cambio del titolo di Stregone Supremo, del suo
+    impero e della sua vita: si dissolve nel nulla lasciando a Reed
+    l'esecuzione del proprio testamento, mentre Scarlet Witch diventa la nuova
+    Stregone Suprema.
+  immagini:
+    - src: /assets/img/marvel-comics/un-mondo-sotto-destino.png
+      alt: "Un mondo sotto Destino - copertina"
+  collegate: [blood-hunt, doom-vs-doctor-strange]
