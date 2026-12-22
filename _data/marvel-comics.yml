@@ -449,7 +449,35 @@
     Terra, dando inizio a World War Hulk.
   immagini:
     - src: /assets/img/marvel-comics/planet-hulk.png
-  collegate: []
+  collegate: [world-war-hulk]
+
+- id: world-war-hulk
+  titolo: "World War Hulk"
+  personaggi: [Hulk, Iron Man, Mister Fantastic, Doctor Strange, Freccia Nera, Sentry]
+  anno: 2007
+  edizione: Marvel Pocket
+  fumetti: "World War Hulk Prologue: World Breaker (2007) #1, World War Hulk (2007) #1-5"
+  autori: [Greg Pak, Peter David, John Romita Jr., Lee Weeks]
+  link: "https://www.panini.it/shp_ita_it/hulk-world-war-hulk-mapok008isbn-it08.html"
+  trama: >
+    Convinto che gli Illuminati abbiano causato l'esplosione che su Sakaar ha
+    ucciso la moglie Caiera, Hulk torna sulla Terra con i Warbound in cerca di
+    vendetta. Sconfigge Freccia Nera, Iron Man, gli Avengers, i Fantastici
+    Quattro e Doctor Strange, che per fermarlo si era affidato al potere del
+    demone Zom, poi trasforma il Madison Square Garden in un'arena dove
+    costringe gli Illuminati a combattere tra loro come gladiatori. Lo scontro
+    con Sentry si chiude con entrambi tornati umani, ma Miek, uno dei
+    Warbound, attacca Banner per risvegliare il mostro e ferisce gravemente
+    Rick Jones, che gli fa da scudo. Hulk riemerge e Miek confessa la verità:
+    a provocare l'esplosione furono i seguaci del Re Rosso, e lui, pur
+    sapendolo, li lasciò fare. La furia di Hulk minaccia di distruggere il
+    pianeta, finché Tony Stark lo colpisce con una rete di satelliti,
+    facendolo tornare Banner, che viene rinchiuso in una base segreta. Intanto
+    su Sakaar emerge dalla lava Skaar, il figlio di Hulk e Caiera.
+  immagini:
+    - src: /assets/img/marvel-comics/world-war-hulk.png
+      alt: "World War Hulk - copertina"
+  collegate: [planet-hulk]
 
 - id: silver-surfer-requiem
   titolo: "Silver Surfer: Requiem"
