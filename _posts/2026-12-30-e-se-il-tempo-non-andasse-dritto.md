@@ -157,6 +157,7 @@ Qui potete combinare le tre risposte con tutte le linee viste finora, e aggiunge
 .capitoli-passo { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; margin:40px 0 24px; font-family:system-ui,sans-serif; font-size:.9rem; line-height:1.4; }
 .capitoli-passo a:last-child:not(:first-child), .capitoli-passo a.avanti { margin-left:auto; }
 .capitolo[hidden] { display:none; }
+.capitolo h2 { scroll-margin-top:72px; }
 </style>
 
 <script>
