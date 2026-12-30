@@ -60,7 +60,7 @@ Cosa sta succedendo? Il punto A segue il nostro tempo. B sta sopra, quindi è pi
 E se l'asse verticale fosse l'altezza $h$ rispetto all'asse orizzontale? Con questa definizione, guardiamo come si spostano i quattro punti mentre il tempo scorre normalmente:
 
 <figure class="tempo" id="f-h-punti">
-<figcaption>Qui sotto, ogni punto si muove lungo una sinusoide: A su quella in basso, C su quella in alto, B e D insieme su quella in mezzo. Tra la più bassa e la più alta c'è una fascia. Il tratto di linea verticale che cade nella fascia, da A a C, è proprio la circonferenza qui sopra, vista di profilo.</figcaption>
+<figcaption>Le frecce tratteggiate sono le altezze $h$ dei quattro punti, misurate dall'asse orizzontale: si allungano e si accorciano mentre il cerchio gira. Qui sotto, ogni punto si muove lungo una sinusoide: A su quella in basso, C su quella in alto, B e D insieme su quella in mezzo. Tra la più bassa e la più alta c'è una fascia. Il tratto di linea verticale che cade nella fascia, da A a C, è proprio la circonferenza qui sopra, vista di profilo.</figcaption>
 <div class="note">Cosa rappresenta, quindi, un punto $(t, h)$ di questo grafico? Non un punto preciso della circonferenza, come prima, ma tutti quelli che all'istante $t$ si trovano ad altezza $h$. Per trovarli basta mettere $y = h$ nell'equazione del cerchio e ricavare $x$:
 $$x = \cos t \pm \sqrt{1 - (h - \sin t)^2}$$</div>
 </figure>
@@ -499,7 +499,15 @@ function drawFrame(canvas, o) {
   if (o.path) o.path(p, X, Y); else trace(p, X, Y, o.axis, o.line, o.t0, o.k, true);
   if (!o.path && !isLeaning(o.axis, o.line)) { g.globalAlpha = 0.16; g.fillStyle = color; g.fill(p); g.globalAlpha = 1; }
   g.strokeStyle = color; g.lineWidth = 2.5; g.stroke(p);
-  if (o.heights) {   // quote a sinistra del cerchio, come nei disegni tecnici: altezza di A, B, C, D dal centro
+  if (o.heights && o.axis === 'h') {   // altezza di A, B, C, D dall'asse orizzontale: una freccia dall'asse a ogni punto
+    for (const [, s] of LANDMARKS) {
+      const [px, py] = point(s, o.t0), x = X(px), dir = Math.sign(py), len = Math.abs(py) * u - 10;   // si ferma al bordo del pallino
+      if (len < 2) continue;
+      const tip = Y(0) - dir * len, back = tip + dir * 7, color = '#e8edf2';
+      line(g, x, Y(0), x, tip, color, 1.5, [4, 3]);
+      if (len > 12) { line(g, x - 4, back, x, tip, color, 1.5); line(g, x + 4, back, x, tip, color, 1.5); }
+    }
+  } else if (o.heights) {   // quote a sinistra del cerchio, come nei disegni tecnici: altezza di A, B, C, D dal centro
     const cx = Math.cos(o.t0), cy = Math.sin(o.t0), q = X(cx - 1.4), color = '#e8edf2';
     line(g, q - 6, Y(cy), X(cx + 1), Y(cy), COL.muted, 1, [2, 4]);
     for (const v of [1, -1]) {
@@ -706,7 +714,7 @@ autoplay.push(frameAndCut('f-scia', { axis: 'h', line: 'dritta', t0: 2.5, k: 0, 
 }
 
 autoplay.push(frameAndCut('f-h-punti', { axis: 'h', line: 'dritta', t0: 0, k: 0 }, {
-  between: true, view: { orange: true, band: true } }));
+  between: true, view: { orange: true, band: true, heights: true } }));
 
 // Il tempo è fermo e cambia solo l'inclinazione: ogni grafico riparte da dove è arrivato quello prima.
 tilt('f-h-uovo', 'h', 0, 0.2, 2.6, { band: true, from: -PI, span: 2 * PI });
