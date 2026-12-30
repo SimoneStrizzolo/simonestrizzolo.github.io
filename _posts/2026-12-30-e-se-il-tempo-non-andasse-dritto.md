@@ -216,7 +216,7 @@ Qui potete combinare le tre risposte con tutte le linee viste finora, e aggiunge
 .tempo .formula { min-height:1.8em; }
 .tempo .controls { display:grid; grid-template-columns:11em minmax(0,1fr) 6.5em; align-items:center; gap:8px 12px; margin-top:12px; font-size:.9rem; }
 .tempo .controls input { width:100%; min-width:0; margin:0; }
-.tempo .controls + .pair { margin-top:16px; }
+.tempo .controls + canvas { margin-top:16px; }
 .tempo .controls output { font-variant-numeric:tabular-nums; }
 .tempo .toggle { display:block; width:64px; margin:0 0 8px auto; padding:4px 0; color:#ffb347; border:1px solid currentColor; border-radius:6px; background:#18202a; font:inherit; font-size:.85rem; cursor:pointer; }
 .tempo .toggle:has(+ canvas) { position:absolute; top:16px; right:16px; margin:0; }
@@ -542,23 +542,6 @@ function drawCut(canvas, o) {
     for (const d of [-1, 0, 1]) { g.beginPath(); wave(d); g.strokeStyle = COL.muted; g.lineWidth = 1.5; g.stroke(); }
   }
   g.restore();
-  if (o.seg) {   // linea qualsiasi, punto per punto; sulla fascia è più spessa dove si vede nel piano x, y
-    const M = 1200;
-    g.save(); g.beginPath(); g.rect(L, top, W, B - top); g.clip();
-    if (o.ghost) line(g, T(o.seg.t), top, T(o.seg.t), B, COL.t, 1.5, [7, 5]);
-    g.beginPath(); for (let i = 0; i <= M; i++) { const [u, t] = segPoint(o.seg, 2 * i / M - 1); g.lineTo(T(t), V(u)); }
-    g.strokeStyle = COL.t; g.lineWidth = 2.5; g.globalAlpha = o.band ? 0.35 : 1; g.stroke(); g.globalAlpha = 1;
-    if (o.band) {
-      g.beginPath();
-      for (let i = 0, inside = false; i <= M; i++) {
-        const was = inside, [u, t] = segPoint(o.seg, 2 * i / M - 1); inside = Math.abs(u - Math.sin(t)) <= 1;
-        if (inside) was ? g.lineTo(T(t), V(u)) : g.moveTo(T(t), V(u));
-      }
-      g.lineWidth = 5; g.stroke();
-    }
-    g.restore();
-    return { g, T, V };
-  }
   if (o.level !== undefined && !o.band) { line(g, L, V(o.level), L + W, V(o.level), o.orange ? COL.t : COL.c, 2.5); return { g, T, V }; }
   if (o.spin !== undefined) {
     const cx = T(from + span / 2), cy = V(0), r = W, dx = r * Math.sin(o.spin), dy = r * Math.cos(o.spin);
@@ -784,7 +767,7 @@ autoplay.push(frameAndCut('f-rumore', { axis: 'v', line: 'rumore', t0: 0.8, k: 0
   step: (dt, s) => { s.t0 = (s.t0 + dt) % (2 * PI); } }));
 
 {
-  const { a, b, body } = pair();
+  const a = canvas('La circonferenza nel piano x, y'), RATIO = 1.8;   // larghezza / altezza del grafico del tempo, che qui non si vede
   const radios = (legend, name, options, onpick) => el('fieldset', { className: 'choices' }, el('legend', { textContent: legend }),
     ...options.map(([value, text], i) => el('label', {},
       el('input', { type: 'radio', name, value, defaultChecked: value === (name === 'linea' ? 'obliqua' : 'h'), autocomplete: 'off', onchange: () => onpick(value) }), text)));
@@ -810,24 +793,20 @@ autoplay.push(frameAndCut('f-rumore', { axis: 'v', line: 'rumore', t0: 0.8, k: 0
       radios('Asse verticale', 'asse', [['s', 'srotolamento s'], ['h', 'altezza h'], ['v', 'altezza dal centro v']], v => { state.axis = v; pick(); }),
       radios('Linea', 'linea', [['dritta', 'dritta'], ['obliqua', 'obliqua'], ['orizzontale', 'orizzontale che scende'], ['ruota', 'che ruota'],
         ['sinusoide', 'sinusoide'], ['meta', 'Tenet']], v => { state.line = v; pick(); }),
-      el('div', { className: 'choices' }, trail, check('noisy', 'Rumore')), formula, ...body],
+      el('div', { className: 'choices' }, trail, check('noisy', 'Rumore')), formula, a],
     draw: s => {
-      const base = { axis: s.axis, from: -PI, orange: true, band: s.axis === 'h' };
       if (s.line === 'orizzontale' || s.line === 'ruota') {
         const flat = s.line === 'orizzontale', t0 = PI;   // il centro del grafico
         // La linea che ruota va da un bordo all'altro del grafico.
-        const hi = HI[s.axis], w = Math.sin(s.angle * PI / 180), v = Math.cos(s.angle * PI / 180) * b.clientWidth / b.clientHeight, m = Math.max(Math.abs(w), Math.abs(v));
+        const hi = HI[s.axis], w = Math.sin(s.angle * PI / 180), v = Math.cos(s.angle * PI / 180) * RATIO, m = Math.max(Math.abs(w), Math.abs(v));
         const seg = { t: t0, hi, noise: s.noisy ? s.noise : 0, ...(flat ? { dt: 2 * PI, u: s.level, du: 0 } : { dt: 2 * PI * w / m, u: 0, du: hi * v / m }) };
-        const q = drawCut(b, { ...base, seg, ghost: !flat });
         const p = drawFrame(a, { t0, path: segPath(s.axis, seg), marks: false, orange: true, ghost: !flat });
-        const marks = segMarks(s.axis, seg);
-        for (const m of marks) badge(p.g, m.name, p.X(m.x), p.Y(m.y));
-        badges(q.g, marks.map(m => ({ name: m.name, px: q.T(m.t), py: q.V(m.u) })));
+        for (const m of segMarks(s.axis, seg)) badge(p.g, m.name, p.X(m.x), p.Y(m.y));
         return;
       }
       jitter.amount = s.noise;
-      const o = { ...s, ...base, line: s.line + (s.noisy ? '+' : ''), level: undefined, win: s.trail ? s.win : 0, ghost: !s.trail && (s.noisy || s.line !== 'dritta'), marks: !s.trail };
-      drawFrame(a, o); drawCut(b, o);
+      const o = { ...s, orange: true, line: s.line + (s.noisy ? '+' : ''), level: undefined, win: s.trail ? s.win : 0, ghost: !s.trail && (s.noisy || s.line !== 'dritta'), marks: !s.trail };
+      drawFrame(a, o);
     } });
   // Mostra solo i comandi che servono alla linea scelta.
   const sync = () => {
