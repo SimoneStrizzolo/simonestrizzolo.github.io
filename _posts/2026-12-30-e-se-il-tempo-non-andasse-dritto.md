@@ -1,35 +1,37 @@
 ---
 layout: post
-title: "E se il tempo non andasse dritto?"
+title: "Costruiamo Tenet in casa"
 author: "Simone Strizzolo"
 categories: nerd
 tags: [nerd, matematica]
 image: tenet.png
 ---
 
-Supponiamo di avere una **circonferenza che trasla attorno all'origine degli assi**, senza ruotare su se stessa. Costruiamo un grafico in funzione del tempo $t$.
+Ho sempre apprezzato Tenet e il suo modo di applicare le inversioni temporali: recentemente ho visto un video YouTube [4D Animations](https://www.youtube.com/watch?v=7iXkP3jI3YE) in cui l'autore cerca di ricrearne la fisica. Ho voluto provare quindi a farlo anche io! Purtroppo non ho un PC abbastanza potente da creare immagini 3D quindi mi sono accontentato del mondo 2D. Note: idee ed equazioni mie, grafici di Claude.
+
+Supponiamo di avere una **circonferenza che trasla attorno all'origine degli assi** senza ruotare su se stessa. Costruiamo un grafico in funzione del tempo $t$.
 
 <!-- Il testo si modifica liberamente. Ogni <figure id="..."> è un grafico: si può spostare o togliere,
      ma l'id non va cambiato. Il codice dei grafici è in fondo al file.
      Formule: $...$ nel testo, $$...$$ su riga propria. Per le graffe usare \lbrace e \rbrace: \{ e \} Jekyll le mangia. -->
 
 <figure class="tempo" id="f-moto">
-<figcaption>Il moto è descritto dalla mappa $t \mapsto \lbrace (x, y): (x - \cos t)^2 + (y - \sin t)^2 = 1 \rbrace$. Il grafico qua sotto mostra il tempo che passa; per il momento, lascio in sospeso il significato dell'asse verticale.</figcaption>
+<figcaption>Il moto è descritto dalla mappa $t \mapsto \lbrace (x, y): (x - \cos t)^2 + (y - \sin t)^2 = 1 \rbrace$. Il grafico qua sotto mostra il tempo che passa; per il momento, lasciamo in sospeso il significato dell'asse verticale.</figcaption>
 </figure>
 
-Guardiamo con attenzione **il secondo grafico**, quello del tempo: notiamo una linea verticale che si muove in orizzontale. **Ogni linea verticale rappresenta la circonferenza nell'istante $t$**. Che succede se, invece di una linea sola, prendo un insieme di linee? Beh, otteniamo la scia del cerchio:
+Guardiamo con attenzione **il secondo grafico**, quello del tempo: notiamo una linea verticale che si muove; **questa linea rappresenta la circonferenza nell'istante $t$**. Che succede se, invece di una linea sola, prendo un insieme di linee? Beh, otteniamo la scia del cerchio:
 
 <figure class="tempo" id="f-scia">
 <figcaption>In arancione la linea di adesso, in rosso le linee dei secondi appena passati.</figcaption>
 </figure>
 
-Fino a qui tutto ok. Il video YouTube [4D Animations](https://www.youtube.com/watch?v=7iXkP3jI3YE) ora si fa la domanda: **cosa succede alla mia circonferenza quando la linea verticale si inclina o cambia forma**? Istintivamente possiamo immaginare che la circonferenza non si muoverà più uniformemente nel tempo, ma non sappiamo come.
+Fino a qui tutto ok. Ora: **cosa succede alla circonferenza quando la linea verticale si inclina o cambia forma**? Istintivamente possiamo immaginare che la circonferenza non si muova più uniformemente nel tempo, ma non sappiamo come.
 
 <figure class="tempo" id="f-indagine">
 <figcaption>Che forma prende la circonferenza in questi casi?</figcaption>
 </figure>
 
-Per rispondere dobbiamo rispondere ad una domanda importante: **cosa rappresenta quel grafico temporale?**
+Per rispondere dobbiamo farci ad una domanda importante: **cosa rappresenta quel grafico temporale?**
 
 ## Prima risposta: lo srotolamento
 
@@ -45,13 +47,13 @@ Se l'asse orizzontale rappresenta il tempo $t$, posso allora usare quello vertic
 <figcaption>Il moto è lo stesso di prima, ma ora l'asse verticale ha un significato: ogni punto della linea è un punto preciso della circonferenza.</figcaption>
 </figure>
 
-Quando la linea è verticale, tutti i punti della circonferenza si muovono nello stesso tempo, e ritroviamo il cerchio di prima. Ma ora possiamo inclinarla, e otteniamo:
+Quando la linea è verticale, tutti i punti della circonferenza si muovono nello stesso tempo. Ma ora possiamo inclinarla, e otteniamo:
 
 <figure class="tempo" id="f-s">
 <figcaption>La linea è descritta da $t = t_0 + k \cdot s$, dove $t_0$ è il nostro tempo e $k$ dice quanto è inclinata (con $k = 0$ è verticale). Tratteggiati, il nostro tempo e il cerchio di prima, quello con la linea verticale. Provate ad aumentare $k$: B e D si allontanano sempre di più dalla linea tratteggiata, uno nel futuro e l'altro nel passato. Con $k = 1$ la curva si richiude, perché i due estremi distano esattamente un giro; andando oltre, si annoda su se stessa.</figcaption>
 </figure>
 
-Cosa sta succedendo? A segue il nostro tempo. B sta sopra, quindi è più avanti: si muove già nel futuro. D sta sotto, quindi è rimasto indietro, nel passato. E C? È il punto in cui abbiamo tagliato: un estremo vive nel futuro e l'altro nel passato, e per questo la curva si apre.
+Cosa sta succedendo? Il punto A segue il nostro tempo. B sta sopra, quindi è più avanti: si muove già nel futuro. D sta sotto, quindi è rimasto indietro, nel passato. E C? È il punto in cui abbiamo tagliato: un estremo vive nel futuro e l'altro nel passato, e per questo la curva si apre.
 
 ## Seconda risposta: l'altezza
 
@@ -83,15 +85,15 @@ Proviamo ora ad estremizzare. Più incliniamo la linea, più il futuro e il pass
 <figcaption>Ora $k$ va da $1$ a $4{,}5$: il cerchio va in pezzi, e alla fine ogni punto compare tre volte. Il grafico qui sotto spiega perché: ogni volta che la linea incrocia la sinusoide di un punto, quel punto compare.</figcaption>
 </figure>
 
-Finora il nostro tempo era fermo. Facciamolo ripartire:
+Provate ora voi.
 
 <figure class="tempo" id="f-obliqua">
-<figcaption>Provate ad aumentare $k$. In arancione la linea di adesso, in rosso quelle dei secondi appena passati; tratteggiati, la linea verticale e il cerchio di prima.</figcaption>
+<figcaption>In arancione la linea di adesso, in rosso quelle dei secondi appena passati; tratteggiati, la linea verticale e il cerchio di prima. Provate ad aumentare $k$: finché $k$ è minore di $1$, la linea incrocia ogni sinusoide una volta sola, e la curva si deforma ma resta intera. Con $k = 1$ siamo al limite: la linea è inclinata quanto il tratto più ripido delle sinusoidi, e a ogni giro la curva fa per un istante una punta, una volta in A e una volta in C. Andando oltre, in certi momenti la linea incrocia la stessa sinusoide tre volte, e la curva si spezza: in basso si stacca una goccia, che si rimpicciolisce e sparisce; in alto ne nasce una dal nulla, che cresce e si unisce al resto.</figcaption>
 </figure>
 
 ## Terza risposta: l'altezza dal centro
 
-C'è un'ultima possibilità. E se l'asse verticale fosse ancora un'altezza, ma misurata **rispetto al centro della circonferenza**? La chiamo $v$: A, il punto più basso, sta in $v = -1$; C, il più alto, in $v = 1$; B e D, alla stessa altezza del centro, in $v = 0$.
+E se l'asse verticale fosse ancora un'altezza, ma misurata **rispetto al centro della circonferenza**? Chiamiamola $v$: A, il punto più basso, sta in $v = -1$; C, il più alto, in $v = 1$; B e D, alla stessa altezza del centro, in $v = 0$.
 
 <figure class="tempo" id="f-v-dritta">
 <figcaption>Prima i punti salivano e scendevano lungo le sinusoidi. Ora l'altezza è misurata dal centro, che si sposta insieme a loro: ogni punto resta sempre allo stesso $v$ (le frecce tratteggiate), e nel grafico si muove in orizzontale.</figcaption>
@@ -99,7 +101,7 @@ C'è un'ultima possibilità. E se l'asse verticale fosse ancora un'altezza, ma m
 $$x = \cos t \pm \sqrt{1 - v^2}, \qquad y = v + \sin t$$</div>
 </figure>
 
-Se proviamo anche questa volta a inclinare la linea verticale, otteniamo che **l'emisfero sud della circonferenza vive sempre nel passato**, e quindi è sempre in ritardo, mentre **l'emisfero nord vive sempre nel futuro**:
+Se proviamo anche questa volta a inclinare la linea verticale, otteniamo che **l'emisfero nord della circonferenza vive sempre nel futuro**, e quindi è sempre in anticipo, mentre **l'emisfero sud vive sempre nel passato**:
 
 <figure class="tempo" id="f-v-uovo">
 <figcaption>La linea è descritta da $t = t_0 + k \cdot v$, con il tempo fermo a $t_0 = 0$ e $k = 0{,}2$. Tratteggiati, la linea verticale e il cerchio di prima. B e D, che stanno all'altezza del centro, restano nel presente.</figcaption>
@@ -113,10 +115,8 @@ Sembra quasi lo stesso uovo della seconda risposta. Per vedere la differenza, sp
 
 Con la seconda risposta conta l'altezza rispetto all'asse orizzontale, e qui la circonferenza sta tutta sopra: **tutti i suoi punti sono nel futuro** (solo A, che sta ad altezza 0, è nel presente), e quindi tutta la circonferenza è più avanti. Con la terza risposta no, perché conta solo l'altezza rispetto al centro: **il nord è più avanti, il sud è più indietro**, ovunque si trovi la circonferenza.
 
-Facciamo ripartire il tempo:
-
 <figure class="tempo" id="f-v">
-<figcaption>Provate ad aumentare $k$. In arancione la linea di adesso, in rosso quelle dei secondi appena passati; tratteggiati, la linea verticale e il cerchio di prima.</figcaption>
+<figcaption>In arancione la linea di adesso, in rosso quelle dei secondi appena passati; tratteggiati, la linea verticale e il cerchio di prima. Provate ad aumentare $k$: qui la linea incontra ogni punto una volta sola, quindi la curva resta sempre chiusa e tutta intera, per qualsiasi $k$. Finché $k$ è minore di $1$ si deforma e basta. Con $k = 1$ siamo al limite: a ogni giro, quando il cerchio tratteggiato è tutto a sinistra e scende più veloce, la curva fa per un istante una punta in D. Andando oltre, chi sta più in alto è così avanti nel futuro da essere già sceso sotto chi stava più in basso: la curva si ripiega e si annoda su se stessa, a partire dal lato sinistro.</figcaption>
 </figure>
 
 ## Extra: Tenet e rumore
@@ -129,8 +129,6 @@ Il primo è **l'effetto Tenet**, come nel film. Spezziamo la linea in due: la me
 <figcaption>La metà di sopra della linea vive in $t = t_0 + \tau$, quella di sotto in $t = t_0 - \tau$, con $t_0 = 0$ e $\tau$ che cresce fino a un giro intero. Tratteggiati, la linea e il cerchio di partenza.</figcaption>
 </figure>
 
-Con lo srotolamento $s$ il cerchio si taglia in verticale, da A a C: la metà destra va avanti, la sinistra va indietro, e **scivolano una lungo l'altra**.
-
 Con l'altezza $h$ il taglio è l'asse orizzontale: sopra vediamo il cerchio che va avanti, sotto quello che va indietro. Dopo un quarto di giro compaiono **due cerchi interi**, e ogni punto si vede due volte; dopo tre quarti **il cerchio sparisce**, ridotto a un punto solo.
 
 Con l'altezza $v$ il cerchio si taglia in orizzontale, da D a B: **i due emisferi si separano**, si incrociano dalla parte opposta e si ricongiungono al punto di partenza, uno nel futuro e l'altro nel passato.
@@ -141,7 +139,7 @@ Il secondo è **il rumore**: la linea trema, e ogni altezza vive in un istante u
 <figcaption>La linea è descritta da $t = t_0 + k \cdot \text{rumore}(v)$. Con $k = 0$ torna dritta; provate ad aumentarlo. Tratteggiati, la linea verticale e il cerchio di prima.</figcaption>
 </figure>
 
-## Tutto insieme
+## Divertitevi voi ora!
 
 Qui potete combinare le tre risposte con tutte le linee viste finora, e aggiungere la scia e il rumore:
 
@@ -175,20 +173,24 @@ Qui potete combinare le tre risposte con tutte le linee viste finora, e aggiunge
     box.append(node);
   }
   const link = (c, text, className = '') => make('a', { href: '#' + c.id, textContent: text, className });
-  const index = make('nav', { className: 'capitoli', ariaLabel: 'Capitoli' });
-  index.append(...chapters.map((c, i) => c.link = link(c, `${i + 1}. ${c.title}`)));
+  // I bottoni dei capitoli stanno sia in cima sia in fondo.
+  const [index, bottom] = ['Capitoli', 'Capitoli, in fondo'].map(ariaLabel => {
+    const nav = make('nav', { className: 'capitoli', ariaLabel });
+    nav.append(...chapters.map((c, i) => link(c, `${i + 1}. ${c.title}`)));
+    return nav;
+  });
   chapters.forEach((c, i) => {
     const step = make('nav', { className: 'capitoli-passo', ariaLabel: 'Capitolo precedente e successivo' });
     if (i) step.append(link(chapters[i - 1], '← ' + chapters[i - 1].title));
     if (chapters[i + 1]) step.append(link(chapters[i + 1], chapters[i + 1].title + ' →', 'avanti'));
     c.box.append(step);
   });
-  article.prepend(index, ...chapters.map(c => c.box));
+  article.prepend(index, ...chapters.map(c => c.box), bottom);
 
   let current = chapters[0];
-  const show = () => chapters.forEach(c => {
+  const show = () => chapters.forEach((c, i) => {
     c.box.hidden = c !== current;
-    c === current ? c.link.setAttribute('aria-current', 'page') : c.link.removeAttribute('aria-current');
+    for (const { children } of [index, bottom]) c === current ? children[i].setAttribute('aria-current', 'page') : children[i].removeAttribute('aria-current');
   });
   const go = () => {
     const id = decodeURIComponent(location.hash.slice(1)), found = id ? chapters.find(c => c.id === id) : chapters[0];
@@ -772,7 +774,7 @@ autoplay.push(frameAndCut('f-v', { axis: 'v', line: 'obliqua', t0: 0, k: 0.2, wi
   step: (dt, s) => { s.t0 = (s.t0 + dt) % (2 * PI); } }));
 
 // Tenet: metà linea va avanti e metà indietro, dal centro del grafico fino ai bordi, cioè un giro intero.
-autoplay.push(compare('f-tenet', [['s', 'Srotolamento s'], ['h', 'Altezza h'], ['v', 'Altezza v']], {
+autoplay.push(compare('f-tenet', [['h', 'Altezza h'], ['v', 'Altezza v']], {
   state: { line: 'meta', t0: 0, k: calm ? 1 : 0, time: 0 }, view: { from: -2 * PI },
   step: (dt, s) => { s.time = (s.time + dt) % (2 * PI + 1); s.k = Math.max(0, s.time - 1); } }));   // un secondo di pausa quando si ricongiungono
 autoplay.push(frameAndCut('f-rumore', { axis: 'v', line: 'rumore', t0: 0.8, k: 0.3 }, {
