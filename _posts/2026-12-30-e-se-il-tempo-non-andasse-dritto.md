@@ -149,11 +149,9 @@ Qui potete combinare le tre risposte con tutte le linee viste finora, e aggiunge
 
 <style>
 .capitoli { display:flex; flex-wrap:wrap; gap:8px; margin:24px 0; scroll-margin-top:72px; font-family:system-ui,sans-serif; font-size:.85rem; line-height:1.4; }
-.capitoli a, .capitoli-passo a { padding:5px 12px; border:1px solid #9994; border-radius:999px; text-decoration:none; }
-.capitoli a:hover, .capitoli-passo a:hover { border-color:currentColor; }
+.capitoli a { padding:5px 12px; border:1px solid #9994; border-radius:999px; text-decoration:none; }
+.capitoli a:hover { border-color:currentColor; }
 .capitoli a[aria-current] { background:#ffb347; border-color:#ffb347; color:#18202a; font-weight:600; }
-.capitoli-passo { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; margin:40px 0 24px; font-family:system-ui,sans-serif; font-size:.9rem; line-height:1.4; }
-.capitoli-passo a:last-child:not(:first-child), .capitoli-passo a.avanti { margin-left:auto; }
 .capitolo[hidden] { display:none; }
 .capitolo h2 { scroll-margin-top:72px; }
 </style>
@@ -172,18 +170,12 @@ Qui potete combinare le tre risposte con tutte le linee viste finora, e aggiunge
     if (node.nodeName === 'H2') { const t = node.textContent.split(': ').pop(); box = open(node.id, t[0].toUpperCase() + t.slice(1)); }
     box.append(node);
   }
-  const link = (c, text, className = '') => make('a', { href: '#' + c.id, textContent: text, className });
+  const link = (c, text) => make('a', { href: '#' + c.id, textContent: text });
   // I bottoni dei capitoli stanno sia in cima sia in fondo.
   const [index, bottom] = ['Capitoli', 'Capitoli, in fondo'].map(ariaLabel => {
     const nav = make('nav', { className: 'capitoli', ariaLabel });
     nav.append(...chapters.map((c, i) => link(c, `${i + 1}. ${c.title}`)));
     return nav;
-  });
-  chapters.forEach((c, i) => {
-    const step = make('nav', { className: 'capitoli-passo', ariaLabel: 'Capitolo precedente e successivo' });
-    if (i) step.append(link(chapters[i - 1], '← ' + chapters[i - 1].title));
-    if (chapters[i + 1]) step.append(link(chapters[i + 1], chapters[i + 1].title + ' →', 'avanti'));
-    c.box.append(step);
   });
   article.prepend(index, ...chapters.map(c => c.box), bottom);
 
