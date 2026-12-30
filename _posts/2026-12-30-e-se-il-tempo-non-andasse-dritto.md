@@ -3,11 +3,11 @@ layout: post
 title: "Costruiamo Tenet in casa"
 author: "Simone Strizzolo"
 categories: nerd
-tags: [nerd, matematica]
+tags: [nerd, matematica, tenet]
 image: tenet.png
 ---
 
-Ho sempre apprezzato Tenet e il suo modo di applicare le inversioni temporali: recentemente ho visto un video YouTube [4D Animations](https://www.youtube.com/watch?v=7iXkP3jI3YE) in cui l'autore cerca di ricrearne la fisica. Ho voluto provare quindi a farlo anche io! Purtroppo non ho un PC abbastanza potente da creare immagini 3D quindi mi sono accontentato del mondo 2D. Note: idee ed equazioni mie, grafici di Claude.
+Ho sempre apprezzato Tenet e il suo modo di applicare le inversioni temporali: recentemente ho visto un video YouTube [4D Animations](https://www.youtube.com/watch?v=7iXkP3jI3YE) in cui l'autore cerca di ricrearne la fisica. Ho voluto provare quindi a farlo anche io! Purtroppo non ho un PC abbastanza potente da creare immagini 3D quindi mi sono accontentato del mondo 2D. Nota 1: idee ed equazioni mie, grafici di Claude. Nota 2: viva la matematica e il suo modo di trascendere la vita!
 
 Supponiamo di avere una **circonferenza che trasla attorno all'origine degli assi** senza ruotare su se stessa. Costruiamo un grafico in funzione del tempo $t$.
 
