@@ -1,13 +1,13 @@
 ---
 layout: post
-title: "Costruiamo Tenet in casa"
+title: "E se il tempo non andasse dritto?"
 author: "Simone Strizzolo"
 categories: nerd
 tags: [nerd, matematica, tenet]
 image: tenet.png
 ---
 
-Ho sempre apprezzato Tenet e il suo modo di applicare le inversioni temporali: recentemente ho visto un video YouTube [4D Animations](https://www.youtube.com/watch?v=7iXkP3jI3YE) in cui l'autore cerca di ricrearne la fisica. Ho voluto provare quindi a farlo anche io! Purtroppo non ho un PC abbastanza potente da creare immagini 3D quindi mi sono accontentato del mondo 2D. Nota 1: idee ed equazioni mie, grafici di Claude. Nota 2: viva la matematica e il suo modo di trascendere la vita!
+Ho sempre apprezzato Tenet e il suo modo di applicare le inversioni temporali: recentemente ho visto un video YouTube, [4D Animations](https://www.youtube.com/watch?v=7iXkP3jI3YE), in cui l'autore cerca di ricrearne la fisica. Ho voluto provare quindi a farlo anch'io! Purtroppo non ho un PC abbastanza potente da creare immagini 3D, quindi mi sono accontentato del mondo 2D. Nota 1: idee ed equazioni mie, grafici di Claude. Nota 2: viva la matematica e il suo modo di trascendere la vita!
 
 Supponiamo di avere una **circonferenza che trasla attorno all'origine degli assi** senza ruotare su se stessa. Costruiamo un grafico in funzione del tempo $t$.
 
@@ -31,7 +31,7 @@ Fino a qui tutto ok. Ora: **cosa succede alla circonferenza quando la linea vert
 <figcaption>Che forma prende la circonferenza in questi casi?</figcaption>
 </figure>
 
-Per rispondere dobbiamo farci ad una domanda importante: **cosa rappresenta quel grafico temporale?**
+Per rispondere dobbiamo farci una domanda importante: **cosa rappresenta quel grafico temporale?**
 
 ## Prima risposta: lo srotolamento
 
