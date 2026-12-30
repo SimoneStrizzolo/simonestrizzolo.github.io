@@ -224,6 +224,7 @@ Qui potete combinare le tre risposte con tutte le linee viste finora, e aggiunge
 .tempo .formula { min-height:1.8em; }
 .tempo .controls { display:grid; grid-template-columns:11em minmax(0,1fr) 6.5em; align-items:center; gap:8px 12px; margin-top:12px; font-size:.9rem; }
 .tempo .controls input { width:100%; min-width:0; margin:0; }
+.tempo .controls + .pair { margin-top:16px; }
 .tempo .controls output { font-variant-numeric:tabular-nums; }
 .tempo .toggle { display:block; width:64px; margin:0 0 8px auto; padding:4px 0; color:#ffb347; border:1px solid currentColor; border-radius:6px; background:#18202a; font:inherit; font-size:.85rem; cursor:pointer; }
 .tempo .toggle:has(+ canvas) { position:absolute; top:16px; right:16px; margin:0; }
@@ -244,7 +245,7 @@ Qui potete combinare le tre risposte con tutte le linee viste finora, e aggiunge
   .tempo .pair { grid-template-columns:minmax(0,1fr); }
   .tempo canvas { height:280px; }
   .tempo .quad canvas { height:130px; }
-  .tempo .controls { grid-template-columns:minmax(0,1fr) auto; }
+  .tempo .controls { grid-template-columns:minmax(0,1fr) auto; grid-auto-flow:dense; }
   .tempo .toggle:has(+ .pair) { position:absolute; top:16px; right:16px; margin:0; }
   .tempo .controls label { grid-column:1; }
   .tempo .controls output { grid-column:2; }
@@ -639,7 +640,7 @@ const SLIDERS = {
   win: { text: 'Quante linee (secondi)', sym: 'w', min: 0, max: 2 * PI, step: 0.01, cls: 'c' },
 };
 
-function figure(id, { state, body, sliders = {}, draw, step }) {
+function figure(id, { state, body, sliders = {}, slidersFirst, draw, step }) {
   const root = $(id), f = { root, state, visible: true, inputs: {} };
   if (!root) return f;   // grafico tolto dal testo
   const box = el('div', { className: 'controls' });
@@ -652,7 +653,8 @@ function figure(id, { state, body, sliders = {}, draw, step }) {
     input.oninput = () => { if (['t0', 'level', 'angle'].includes(key)) setPlaying(f, false); state[key] = +input.value; f.render(); };
     f.inputs[key] = { d, lab, input, out }; box.append(lab, input, out);
   }
-  root.prepend(...body, ...(box.children.length ? [box] : []));   // la didascalia resta sotto
+  const at = slidersFirst ? body.length - 1 : body.length;   // slidersFirst: slider subito sopra i grafici
+  root.prepend(...body.slice(0, at), ...(box.children.length ? [box] : []), ...body.slice(at));   // la didascalia resta sotto
   f.step = step || (dt => { state.t0 = (state.t0 + dt) % ((sliders.t0 && sliders.t0.max) || T_MAX); });   // un giro ogni 2π secondi, come nel testo
   f.render = () => {
     for (const [key, { d, input, out }] of Object.entries(f.inputs)) {
@@ -805,7 +807,7 @@ autoplay.push(frameAndCut('f-rumore', { axis: 'v', line: 'rumore', t0: 0.8, k: 0
   const check = (key, text) => el('label', {}, el('input', { type: 'checkbox', autocomplete: 'off', onchange: e => { state[key] = e.target.checked; sync(); } }), text);
   const trail = check('trail', 'Scia');
   const f = figure('f-finale', {
-    state, sliders: { t0: TURN, k: { text: 'Intensità k' }, level: {}, angle: {}, win: {}, noise: {} },
+    state, slidersFirst: true, sliders: { t0: TURN, k: { text: 'Intensità k' }, level: {}, angle: {}, win: {}, noise: {} },
     step: (dt, s) => {
       const top = TOP[s.axis];
       if (s.line === 'orizzontale') { s.level -= dt * 2 * top / 7; if (s.level < -top) s.level = top; }
@@ -852,7 +854,6 @@ autoplay.push(frameAndCut('f-rumore', { axis: 'v', line: 'rumore', t0: 0.8, k: 0
     level.input.min = -top; level.input.max = top; level.d.sym = state.axis;
     sync();
   };
-  f.startsStopped = true;
   autoplay.push(f);
   if (f.root) pick();
 }
@@ -860,7 +861,7 @@ autoplay.push(frameAndCut('f-rumore', { axis: 'v', line: 'rumore', t0: 0.8, k: 0
 for (const f of autoplay) if (f.root) {
   f.toggle = el('button', { type: 'button', className: 'toggle', onclick: () => setPlaying(f, !f.playing) });
   f.root.prepend(f.toggle);
-  setPlaying(f, !calm && !f.startsStopped);
+  setPlaying(f, !calm);
 }
 // Si animano solo le figure sullo schermo.
 const seen = new IntersectionObserver(es => es.forEach(e => {
